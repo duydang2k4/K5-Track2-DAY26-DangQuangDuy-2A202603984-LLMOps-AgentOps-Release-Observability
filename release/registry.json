@@ -9,10 +9,19 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-12T15:13:48+00:00",
       "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:00040ef16f8972f6",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "Quy định P1–P3 và điều kiện chuyển cấp, thêm ví dụ phân biệt sự cố với câu hỏi.",
+      "created_at": "2026-12-12T15:15:43+00:00",
+      "langfuse_version": 2
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +30,13 @@
       "to": 1,
       "at": "2026-12-12T15:13:49+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T15:15:52+00:00",
+      "reason": "rel-db44bdc59a promoted"
     }
   ]
 }
