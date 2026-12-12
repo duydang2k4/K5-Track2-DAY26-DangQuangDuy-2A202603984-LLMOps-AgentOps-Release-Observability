@@ -1,0 +1,6 @@
+python src/run.py eval --label production
+v2.yaml [sha256:00040ef16f8972f6] dataset ds-14494468b0
+  n=20 (chấm 20, coverage 100.0%) | score 90.0% [cat 95.0%, pri 90.0%, esc 85.0%] | json_valid 95.0% | tool_err 0.0% | p95 1060 ms | cost/item $0.000069
+  report: submission\reports\eval-v2-00040ef1.json
+
+exit=0 elapsed=6.156s

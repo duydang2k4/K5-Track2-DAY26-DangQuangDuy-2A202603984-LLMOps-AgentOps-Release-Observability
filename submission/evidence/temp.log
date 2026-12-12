@@ -1,0 +1,6 @@
+python src/run.py eval --bundle scratch/v1-temp.yaml
+v1-temp.yaml [sha256:b33975849fe06000] dataset ds-14494468b0
+  n=20 (chấm 20, coverage 100.0%) | score 48.3% [cat 70.0%, pri 30.0%, esc 45.0%] | json_valid 85.0% | tool_err 0.0% | p95 1044 ms | cost/item $0.000064
+  report: submission\reports\eval-v1-temp-b3397584.json
+
+exit=0 elapsed=5.578s

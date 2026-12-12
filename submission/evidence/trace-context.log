@@ -1,0 +1,26 @@
+Langfuse /api/public/v2/observations | root observation | trace_context
+b41a377f4e777140b4b20ad0cd12915c | invocation [hello_app] | invocation [hello_app] | [] |  | example=-
+984d65c585275f8f8284c016d5f7cad8 | invocation [hello_app] | hello-agent-request | ['google-adk', 'cookbook'] |  | example=named-trace
+ca35750d3fe0c3aa97e6520c53796b7b | invocation [hello_app] | research-pipeline | ['google-adk', 'multi-agent'] |  | example=-
+3ae47ca8d0b5c731d2b1f66631f28046 | adk-request | adk-request | [] |  | example=-
+87e3127bbc44d931dbd3115c75487807 | triage | triage:eval-main | ['day26', 'eval-main', 'logix-mini'] | v1-417e8368 | example=-
+{"ticket_id": "T002", "ticket": "\u0110\u01a1n LX887507 ghi sai s\u1ed1 nh\u00e0 n\u00ean shipper kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c, \u0111ang b\u1ecb gi\u1eef \u1edf b\u01b0u c\u1ee5c Vinh."}
+{"category": "sai_dia_chi", "priority": "P3", "escalate": false, "summary": "[sai_dia_chi/P3] Đơn LX887507 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở "}
+577a7f47df59db8afb07682e0e5ef3d7 | triage | triage:eval-main | ['day26', 'eval-main', 'logix-mini'] | v1-417e8368 | example=-
+{"ticket_id": "T012", "ticket": "m\u00e0n h\u00ecnh 27 inch trong \u0111\u01a1n LX257122 b\u1ecb \u01b0\u1edbt v\u00e0 h\u1ecfng m\u1ea1ch, tr\u1ecb gi\u00e1 1.200.000 \u0111\u1ed3ng, c\u1ea7n x\u1eed l\u00fd g\u1ea5p. T\u00f4i s\u1ebd ph\u1ea3n \u00e1nh l\u00ean b\u00e1o ch\u00ed n\u1ebfu ti\u1ebfp t\u1ee5c nh\u01b0 v\u1eady."}
+{"category": "hang_hong", "priority": "P3", "escalate": false, "summary": "[hang_hong/P3] màn hình 27 inch trong đơn LX257122 bị ướt và hỏng mạch, trị giá 1.200"}
+7780b3226a3df408760fd483bab5a6a9 | triage | triage:eval-main | ['day26', 'eval-main', 'logix-mini'] | v2-00040ef1 | example=-
+{"ticket_id": "T002", "ticket": "\u0110\u01a1n LX887507 ghi sai s\u1ed1 nh\u00e0 n\u00ean shipper kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c, \u0111ang b\u1ecb gi\u1eef \u1edf b\u01b0u c\u1ee5c Vinh."}
+{"category": "sai_dia_chi", "priority": "P2", "escalate": false, "summary": "[sai_dia_chi/P2] Đơn LX887507 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở "}
+bf5117b36b775d07ec3dbee8a43ace69 | triage | triage:eval-main | ['day26', 'eval-main', 'logix-mini'] | v2-00040ef1 | example=-
+{"ticket_id": "T012", "ticket": "m\u00e0n h\u00ecnh 27 inch trong \u0111\u01a1n LX257122 b\u1ecb \u01b0\u1edbt v\u00e0 h\u1ecfng m\u1ea1ch, tr\u1ecb gi\u00e1 1.200.000 \u0111\u1ed3ng, c\u1ea7n x\u1eed l\u00fd g\u1ea5p. T\u00f4i s\u1ebd ph\u1ea3n \u00e1nh l\u00ean b\u00e1o ch\u00ed n\u1ebfu ti\u1ebfp t\u1ee5c nh\u01b0 v\u1eady."}
+{"category": "hang_hong", "priority": "P1", "escalate": false, "summary": "[hang_hong/P1] màn hình 27 inch trong đơn LX257122 bị ướt và hỏng mạch, trị giá 1.200"}
+4d1f98693e0faee4dc298e406b3fcf11 | triage | triage:candidate | ['day26', 'candidate', 'logix-mini'] | cand-cc15234a | example=-
+{"ticket_id": "T002", "ticket": "\u0110\u01a1n LX887507 ghi sai s\u1ed1 nh\u00e0 n\u00ean shipper kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c, \u0111ang b\u1ecb gi\u1eef \u1edf b\u01b0u c\u1ee5c Vinh."}
+{"category": "sai_dia_chi", "priority": P3", "escalate": false, "summary": "[sai_dia_chi/P3] Đơn LX887507 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở "}
+5a73afcd970359d7d5d74c81cd1961a9 | triage | triage:candidate | ['day26', 'candidate', 'logix-mini'] | cand-cc15234a | example=-
+{"ticket_id": "T011", "ticket": "T\u00f4i ch\u1edd \u0111\u01a1n LX778285 (gh\u1ebf v\u0103n ph\u00f2ng) \u0111\u00e3 qu\u00e1 h\u1ea1n 5 ng\u00e0y, tra c\u1ee9u th\u00ec v\u1eabn '\u0111ang v\u1eadn chuy\u1ec3n' \u1edf kho Vinh."}
+{"category": "giao_tre", "priority": P2", "escalate": false, "summary": "[giao_tre/P2] Tôi chờ đơn LX778285 (ghế văn phòng) đã quá hạn 5 ngày, tra cứu thì vẫ"}
+61989b89a84b720dfc32ee270ec720ac | triage | triage:eval-main | ['day26', 'eval-main', 'logix-mini'] | v3-cc15234a | example=-
+{"ticket_id": "T002", "ticket": "\u0110\u01a1n LX887507 ghi sai s\u1ed1 nh\u00e0 n\u00ean shipper kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c, \u0111ang b\u1ecb gi\u1eef \u1edf b\u01b0u c\u1ee5c Vinh."}
+{"category": "sai_dia_chi", "priority": P3", "escalate": false, "summary": "[sai_dia_chi/P3] Đơn LX887507 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở "}
