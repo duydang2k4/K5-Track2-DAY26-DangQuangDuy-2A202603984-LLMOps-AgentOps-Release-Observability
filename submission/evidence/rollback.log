@@ -1,0 +1,4 @@
+python src/run.py rollback --to-version 2 --reason "JSON hợp lệ chỉ 70%, score giảm 35 điểm phần trăm, khôi phục v2" --ticket INC-26012
+Đã rollback: production -> v2 (release rel-3f3d44c14e)
+
+exit=0 elapsed=4.125s
