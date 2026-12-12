@@ -1,0 +1,22 @@
+python .venv/pace.py
+Langfuse client is authenticated and ready!
+
+=== Part 1: Google ADK + Langfuse ===
+
+--- Example 1: Hello world agent with a tool call ---
+Hello Langfuse 👋
+
+--- Example 2: Named and filterable traces ---
+Hello Langfuse 👋
+Waiting 65s for the Gemini quota window.
+
+--- Example 3: Multi-agent pipeline with Workflow ---
+[researcher] * Langfuse is an open-source LLM engineering platform designed for observability, tracing, prompt management, and evaluation of AI applications.
+* It enables developers to monitor real-time operational metrics, including API costs, latency, and model output quality.
+[writer] Langfuse is an open-source LLM engineering platform designed for AI application observability, tracing, prompt management, and evaluation, allowing developers to conveniently monitor real-time operational metrics like API costs, latency, and model output quality.
+
+--- Example 4: Score traces with user feedback ---
+Hello Langfuse 👋
+Scored trace_id: 3ae47ca8d0b5c731d2b1f66631f28046
+
+exit=0 elapsed=143.922s

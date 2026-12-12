@@ -1,0 +1,28 @@
+Langfuse GET /api/public/v2/observations (UTC)
+b41a377f4e777140b4b20ad0cd12915c
+  2026-12-12T15:15:24.086Z invocation [hello_app] | CHAIN | 0 tokens | example=-
+  2026-12-12T15:15:24.138Z agent_run [hello_agent] | AGENT | 0 tokens | example=-
+  2026-12-12T15:15:24.943Z call_llm | GENERATION | 118 tokens | example=-
+  2026-12-12T15:15:28.112Z say_hello | TOOL | 0 tokens | example=-
+  2026-12-12T15:15:28.119Z call_llm | GENERATION | 161 tokens | example=-
+984d65c585275f8f8284c016d5f7cad8
+  2026-12-12T15:16:20.996Z invocation [hello_app] | CHAIN | 0 tokens | example=named-trace
+  2026-12-12T15:16:21.001Z agent_run [hello_agent] | AGENT | 0 tokens | example=named-trace
+  2026-12-12T15:16:21.011Z call_llm | GENERATION | 119 tokens | example=named-trace
+  2026-12-12T15:16:22.805Z say_hello | TOOL | 0 tokens | example=named-trace
+  2026-12-12T15:16:22.808Z call_llm | GENERATION | 175 tokens | example=named-trace
+ca35750d3fe0c3aa97e6520c53796b7b
+  2026-12-12T15:17:29.467Z invocation [hello_app] | CHAIN | 0 tokens | example=-
+  2026-12-12T15:17:29.468Z invoke_workflow research_pipeline | CHAIN | 0 tokens | example=-
+  2026-12-12T15:17:29.476Z agent_run [researcher] | AGENT | 0 tokens | example=-
+  2026-12-12T15:17:29.477Z call_llm | GENERATION | 378 tokens | example=-
+  2026-12-12T15:17:33.073Z agent_run [writer] | AGENT | 0 tokens | example=-
+  2026-12-12T15:17:33.074Z call_llm | GENERATION | 993 tokens | example=-
+3ae47ca8d0b5c731d2b1f66631f28046
+  2026-12-12T15:17:38.473Z adk-request | SPAN | 0 tokens | example=-
+  2026-12-12T15:17:38.474Z invocation [hello_app] | CHAIN | 0 tokens | example=-
+  2026-12-12T15:17:38.481Z agent_run [hello_agent] | AGENT | 0 tokens | example=-
+  2026-12-12T15:17:38.483Z call_llm | GENERATION | 127 tokens | example=-
+  2026-12-12T15:17:39.806Z call_llm | GENERATION | 183 tokens | example=-
+  2026-12-12T15:17:39.806Z say_hello | TOOL | 0 tokens | example=-
+3ae47ca8d0b5c731d2b1f66631f28046 | user-feedback | 1 | NUMERIC | The answer was helpful.
