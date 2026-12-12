@@ -2,11 +2,12 @@
 
 ## 1. Thông tin
 
-Đặng Quang Duy · `2A202603984` · [Repository](https://github.com/duydang2k4/K5-Track2-DAY26-DangQuangDuy-2A202603984-LLMOps-AgentOps-Release-Observability) · [Liên hệ GitHub](https://github.com/duydang2k4)
-
-Email liên hệ theo thông tin tác giả commit trên GitHub.
-
-Windows · Python 3.11.9 · ADK 2.16.1 · Policy `gate-v1`
+- Họ tên: Đặng Quang Duy
+- MSSV (trùng `student.yaml`): 2A202603984
+- Email: dqduy4444@gmail.com
+- Link repository: https://github.com/duydang2k4/K5-Track2-DAY26-DangQuangDuy-2A202603984-LLMOps-AgentOps-Release-Observability.git
+- Dataset version (in ra khi chạy `eval`): ds-14494468b0 (bộ ticket chính, 20 ticket)
+- Hệ điều hành / Python: Windows / Python 3.11.9
 
 **Kết luận.** Trên 20 ticket của `ds-14494468b0`, v2 tăng từ 44 lên 54 trường đúng trên 60 trường được chấm. Sáu cải thiện đến từ priority, bốn từ escalate. JSON hợp lệ vẫn ở sát ngưỡng 19/20. Cần theo dõi riêng lỗi định dạng và lỗi chuyển cấp ngay cả khi điểm trung bình đạt 90%.
 
